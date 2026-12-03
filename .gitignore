@@ -1,0 +1,13 @@
+# Sheet web-app URL + key (copy secrets.example.h to secrets.h and fill it in)
+EC200U_UNO/secrets.h
+
+# Build output
+build/
+*.hex
+*.elf
+
+# SimStudio staged proposals
+*.ai-proposed.*
+
+# Claude Code local settings
+.claude/settings.local.json
